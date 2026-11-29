@@ -19,6 +19,8 @@ public partial class MainWindow : Window
         g = new CGestionale();
         g.Fine += OnFine;
         g.Attacca += OnColori;
+        g.AggiornaPedoni += OnAggiornaPedoni;
+        g.AggiornaGuardie += OnAggiornaGuardie;
     }
 
     public void OnColori(object sender, EventArgs e)
@@ -28,7 +30,7 @@ public partial class MainWindow : Window
         Pedoni.Background = Brushes.Yellow;
     }
 
-    public new void OnFine(object sender, EventArgs e)
+    public void OnFine(object sender, EventArgs e)
     {
         Prossimo.IsEnabled = false;
         EseguiTutto.IsEnabled = false;
@@ -46,10 +48,41 @@ public partial class MainWindow : Window
 
     public void CaricaFigure()
     {
-        Pedoni.ItemsSource = g.PedoniString;
-        Guardie.ItemsSource = g.GuardieString;
         ListaFileOutput.ItemsSource = g.Output;
         Re.Content = "♔" + g.Re.Nome;
+    }
+
+    public void OnAggiornaPedoni(object sender, EventArgs e)
+    {
+        Pedoni.Children.Clear();
+        foreach(CPedone p in g.Pedoni)
+        {
+            Button b = new Button
+            {
+                Content = p.Nome + "\n♟️",
+                Tag = p
+            };
+
+            b.Click += (sender, e) => g.EventoCattura(p, "Cattura "+ p.Nome);
+
+            Pedoni.Children.Add(b);
+        }
+    }
+
+    public void OnAggiornaGuardie(object sender, EventArgs e)
+    {
+        Guardie.Children.Clear();
+        foreach (CGuardia gua in g.Guardie)
+        {
+            Button b = new Button
+            {
+                Content = gua.Nome + "\n♟️",
+                Tag = gua
+            };
+            b.Click += (sender, e) => g.EventoCattura(gua, "Cattura "+ gua.Nome);
+
+            Guardie.Children.Add(b);
+        }
     }
 
     private async void Passo(object? sender, Avalonia.Interactivity.RoutedEventArgs e)

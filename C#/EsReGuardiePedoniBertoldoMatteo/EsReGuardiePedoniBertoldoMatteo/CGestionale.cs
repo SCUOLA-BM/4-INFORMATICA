@@ -13,9 +13,7 @@ namespace EsReGuardiePedoniBertoldoMatteo
     internal class CGestionale
     {
         public List<CPedone> Pedoni { get; set; }
-        public ObservableCollection<string> PedoniString { get; set; }
         public List<CGuardia> Guardie { get; set; }
-        public ObservableCollection<string> GuardieString { get; set; }
         public CRe Re { get; set; }
         public ObservableCollection<string> Output { get; set; }
         private CPedone ped;
@@ -28,6 +26,8 @@ namespace EsReGuardiePedoniBertoldoMatteo
         public event EventHandler Attacca;
         public event EventHandler? Fine;
         public event EventHandler<string>? Cattura;
+        public event EventHandler? AggiornaPedoni;
+        public event EventHandler? AggiornaGuardie;
 
         public CGestionale()
         {
@@ -47,9 +47,9 @@ namespace EsReGuardiePedoniBertoldoMatteo
                 foreach (string p in figure)
                 {
                     ped = new CPedone(p);
-                    IscriviEventi(ped); ;
+                    IscriviEventi(ped);
                     Pedoni.Add(ped);
-                    PedoniString.Add("♟️ " + p);
+                    AggiornaPedoni?.Invoke(this, EventArgs.Empty);
                 }
                 figure = contenuto[1].Split(" ");
                 foreach (string g in figure)
@@ -57,7 +57,7 @@ namespace EsReGuardiePedoniBertoldoMatteo
                     gua = new CGuardia(g);
                     IscriviEventi(gua);
                     Guardie.Add(gua);
-                    GuardieString.Add("♖ " + g);
+                    AggiornaGuardie?.Invoke(this, EventArgs.Empty);
                 }
                 Re = new CRe(contenuto[0]);
                 IscriviEventi(Re);
@@ -81,8 +81,6 @@ namespace EsReGuardiePedoniBertoldoMatteo
             contenuto = new string[103];
             Pedoni = new List<CPedone>();
             Guardie = new List<CGuardia>();
-            PedoniString = new ObservableCollection<string>();
-            GuardieString = new ObservableCollection<string>();
             Output = new ObservableCollection<string>();
         }
 
@@ -90,39 +88,27 @@ namespace EsReGuardiePedoniBertoldoMatteo
         {
             string[] output = new string[100];
             string[] comando = comandi[index].Split(" ");
-            Output.Clear();
-            Output.Add("> " + comandi[index]);
-            ScriviFile("\n> " + comandi[index] + "\n");
+            
             if (comandi[index] == "Attacca Re")
             {
+                Output.Clear();
+                Output.Add("> Attacca Re");
+                ScriviFile("\n> Attacca Re\n");
                 Attacca?.Invoke(this, EventArgs.Empty);
                 index++;
             }
             else if (comando[0] == "Cattura")
             {
                 index++;
-                Cattura?.Invoke(this, comando[1]); //per sottoscriverlo
-                foreach (CPedone p in Pedoni)
-                {
-                    if (p.Nome == comando[1])
-                    {
-                        Pedoni.Remove(p);
-                        AggiornaPedoniString();
-                        return;
-                    }
-                }
-                foreach (CGuardia g in Guardie)
-                {
-                    if (g.Nome == comando[1])
-                    {
-                        Guardie.Remove(g);
-                        AggiornaGuardieString();
-                        return;
-                    }
-                }
+                CFigura f = TrovaFigura(comando[1]);
+                if (f == null) return;
+                EventoCattura(f, comandi[index]);
             }
             else if (comandi[index] == "End")
             {
+                Output.Clear();
+                Output.Add("> End" );
+                ScriviFile("\n> End\n");
                 Fine?.Invoke(this, EventArgs.Empty);
             }
             else
@@ -130,7 +116,15 @@ namespace EsReGuardiePedoniBertoldoMatteo
                 Output.Add("Comando non valido");
                 ScriviFile("Comando non valido");
             }
+        }
 
+        public CFigura TrovaFigura(string nome)
+        {
+            foreach (var p in Pedoni) if (p.Nome == nome) return p;
+
+            foreach (var g in Guardie) if(g.Nome == nome) return g;
+
+            return null; //non trovato
         }
 
         public void RimuoviEventi()
@@ -150,33 +144,6 @@ namespace EsReGuardiePedoniBertoldoMatteo
 
         }
 
-        public void AggiornaPedoniString()
-        {
-            PedoniString.Clear();
-            foreach (CPedone p in Pedoni)
-            {
-                PedoniString.Add("♟️ " + p.Nome);
-            }
-        }
-
-        public void AggiornaGuardieString()
-        {
-            GuardieString.Clear();
-            foreach (CGuardia g in Guardie)
-            {
-                GuardieString.Add("♖ " + g.Nome);
-            }
-        }
-
-        public virtual void ScatenaEvento(EventHandler<string>? evento)
-        {
-            if (evento == null) return;
-            Output.Clear();
-            Output.Add("> " + comandi[index]);
-            ScriviFile("\n> " + comandi[index] + "\n");
-            evento?.Invoke(this, comandi[index]); //scateno evento
-        }
-
         public void ScriviFile(string str)
         {
             string percorso = "output.txt";
@@ -191,6 +158,26 @@ namespace EsReGuardiePedoniBertoldoMatteo
                 ScriviFile(frase);
                 Output.Add(frase);
             }
+        }
+
+        public void EventoCattura(CFigura f, string m)
+        {
+
+            Output.Clear();
+            Output.Add("> " + m);
+            ScriviFile("\n> " + m + "\n");
+            Cattura?.Invoke(this, f.Nome);
+            if (f is CPedone ped)
+            {
+                Pedoni.Remove(ped);
+                AggiornaPedoni?.Invoke(this, EventArgs.Empty);
+            }
+            else if (f is CGuardia gua)
+            {
+                Guardie.Remove(gua);
+                AggiornaGuardie?.Invoke(this, EventArgs.Empty);
+            }
+
         }
     }
 }

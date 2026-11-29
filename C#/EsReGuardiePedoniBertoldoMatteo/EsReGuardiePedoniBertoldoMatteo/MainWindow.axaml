@@ -12,10 +12,10 @@
                   <StackPanel Spacing="11">
                         <Grid ColumnDefinitions="*,*">
                             <GroupBox Header="PEDONI" Grid.Column="0" Margin="11">
-                                <ListBox Name="Pedoni" HorizontalAlignment="Center" FontSize="11" />
+                                <WrapPanel Name="Pedoni" HorizontalAlignment="Center" />
                             </GroupBox>
                             <GroupBox Header="GUARDIE" Grid.Column="1" Margin="11">
-                                <ListBox Name="Guardie"  HorizontalAlignment="Center" FontSize="11"/>
+                                <WrapPanel Name="Guardie"  HorizontalAlignment="Center" />
                             </GroupBox>
                         </Grid>
                         <GroupBox Header="RE" HorizontalAlignment="Center">
