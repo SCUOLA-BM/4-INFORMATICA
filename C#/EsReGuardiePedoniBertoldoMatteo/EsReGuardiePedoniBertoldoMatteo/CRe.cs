@@ -4,26 +4,24 @@ using System.Text;
 
 namespace EsReGuardiePedoniBertoldoMatteo
 {
-    internal class CRe
+    internal class CRe: CFigura
     {
-        public string Nome {  get; set; }
-        CGestionale G;
 
-        public CRe(string n, CGestionale g)
+        public CRe(string n) : base(n) { }
+
+        public override void GestisciAttacco(object sender, EventArgs e)
         {
-            Nome = n;
-            G = g;
-            G.Attacca += OnAttacca;
+            OnMessaggio("Il Re "+ Nome + " è sotto attacco\n" );
         }
 
-        private string OnAttacca()
-        {
-            return "Il Re " + Nome + " è sotto attacco";
-        }
+        public event EventHandler? Allerta;
 
-        public void Cattura()
+        public override void GestisciCattura(object sender, string nomeCattura)
         {
-            G.Attacca -= OnAttacca;
+            if (sender is CGestionale g && nomeCattura == Nome)
+            {
+                Allerta?.Invoke(this, EventArgs.Empty);
+            }
         }
     }
 }

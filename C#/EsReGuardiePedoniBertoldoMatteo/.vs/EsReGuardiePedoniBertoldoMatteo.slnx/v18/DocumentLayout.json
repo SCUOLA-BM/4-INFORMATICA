@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\cgestionale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\cgestionale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\cfigura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\cfigura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\cpedone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,14 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\cre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\cre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,11 +38,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "MainWindow.axaml",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml",
@@ -51,13 +55,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "MainWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAswEcAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwDYAAABWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T10:10:34.841Z",
               "IsPinned": true,
@@ -65,13 +69,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "CGestionale.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCYAAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAkwDAAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T14:13:20.447Z",
               "IsPinned": true,
@@ -83,39 +87,52 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "CFigura.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
+              "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
+              "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T08:16:42.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "CPedone.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CPedone.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CPedone.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CPedone.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CPedone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T10:14:28.269Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "CGuardia.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CGuardia.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CGuardia.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CGuardia.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CGuardia.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T10:13:29.786Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "CRe.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CRe.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CRe.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CRe.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CRe.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T10:11:16.972Z",
               "EditorCaption": ""

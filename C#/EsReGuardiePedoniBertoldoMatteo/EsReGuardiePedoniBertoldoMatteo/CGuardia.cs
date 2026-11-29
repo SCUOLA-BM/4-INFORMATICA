@@ -4,26 +4,14 @@ using System.Text;
 
 namespace EsReGuardiePedoniBertoldoMatteo
 {
-    internal class CGuardia
+    internal class CGuardia : CFigura
     {
-        public string Nome { get; set; }
-        CGestionale G;
 
-        public CGuardia(string n, CGestionale g)
-        {
-            Nome = n;
-            G = g;
-            G.Attacca += OnAttacca;
-        }
+        public CGuardia(string n) : base(n) { }
 
-        private string OnAttacca()
+        public override void GestisciAttacco(object sender, EventArgs e)
         {
-            return "Guardia " + Nome + " sta difendendo";
-        }
-
-        public void Cattura()
-        {
-            G.Attacca -= OnAttacca;
+            OnMessaggio("Guardia " + Nome + " sta difendendo\n");
         }
     }
 }

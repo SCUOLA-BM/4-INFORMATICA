@@ -5,26 +5,14 @@ using System.Xml.Serialization;
 
 namespace EsReGuardiePedoniBertoldoMatteo
 {
-    internal class CPedone
+    internal class CPedone : CFigura
     {
-        public string Nome { get; set; }
-        CGestionale G;
 
-        public CPedone(string n, CGestionale g)
-        {
-            Nome = n;
-            G = g;
-            G.Attacca += OnAttacca;
-        }
+        public CPedone(string n) : base(n) { }
 
-        private string OnAttacca()
+        public override void GestisciAttacco(object sender, EventArgs e)
         {
-            return "Pedone " + Nome + " si sta preparando";
-        }
-
-        public void Cattura()
-        {
-            G.Attacca -= OnAttacca;
+            OnMessaggio("Pedone "+ Nome + " si sta preparando\n" );
         }
     }
 }

@@ -1,6 +1,7 @@
 ﻿using Avalonia.Controls;
 using Avalonia.LogicalTree;
 using Avalonia.Media;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -20,19 +21,19 @@ public partial class MainWindow : Window
         g.Attacca += OnColori;
     }
 
-    public string OnColori()
+    public void OnColori(object sender, EventArgs e)
     {
         Re.Background = Brushes.Red;
         Guardie.Background = Brushes.LightBlue;
         Pedoni.Background = Brushes.Yellow;
-        return "";
     }
 
-    private string OnFine()
+    public new void OnFine(object sender, EventArgs e)
     {
         Prossimo.IsEnabled = false;
         EseguiTutto.IsEnabled = false;
-        return "Simulazione Terminata";
+        g.Output.Add("Simulazione Terminata");
+        g.ScriviFile("Simulazione terminata");
     }
 
     private void CaricaFile(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
@@ -54,7 +55,11 @@ public partial class MainWindow : Window
     private async void Passo(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
         g.Passo();
+        Prossimo.IsEnabled = false;
+        EseguiTutto.IsEnabled = false;
         await Task.Delay(1000);
+        Prossimo.IsEnabled = true;
+        EseguiTutto.IsEnabled = true;
 
         Re.Background = Brushes.Black;
         Guardie.Background = Brushes.Black;
@@ -66,6 +71,8 @@ public partial class MainWindow : Window
 
     private async void eseguiTutto(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
     {
+        EseguiTutto.IsEnabled = false;
+        Prossimo.IsEnabled = false;
         for(int i = 0; i< g.NumComandi; i++ )
         {
             Passo(sender, e);
