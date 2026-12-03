@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EsReGuardiePedoniBertoldoMatteo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be5be8aa823fc5f8c09dfb726ba99a0201248fa0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13ee555f53ae293888d3af1d6fb2380244fa40da")]
 [assembly: System.Reflection.AssemblyProductAttribute("EsReGuardiePedoniBertoldoMatteo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EsReGuardiePedoniBertoldoMatteo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

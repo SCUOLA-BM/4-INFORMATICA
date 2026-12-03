@@ -1,0 +1,7 @@
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\bin\Debug\EsOcaBertoldoMatteo.exe.config
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\bin\Debug\EsOcaBertoldoMatteo.exe
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\bin\Debug\EsOcaBertoldoMatteo.pdb
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\obj\Debug\EsOcaBertoldoMatteo.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\obj\Debug\EsOcaBertoldoMatteo.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\obj\Debug\EsOcaBertoldoMatteo.exe
+C:\Users\ASUS\Desktop\ITISROSSI\4Rossi\INFORMATICA\C#\EsOcaBertoldoMatteo\EsOcaBertoldoMatteo\obj\Debug\EsOcaBertoldoMatteo.pdb

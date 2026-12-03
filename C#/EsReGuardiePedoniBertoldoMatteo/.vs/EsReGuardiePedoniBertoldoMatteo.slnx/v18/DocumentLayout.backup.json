@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\cfigura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\cfigura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|solutionrelative:esreguardiepedonibertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B2C93991-2DDB-A382-05D0-EC9CD24317E9}|EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esreguardiepedonibertoldomatteo\\esreguardiepedonibertoldomatteo\\cpedone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,15 +38,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "MainWindow.axaml",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml",
@@ -59,13 +55,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\MainWindow.axaml.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAEwEEAAABHAAAAAAAAAA==",
+              "ViewState": "AgIAADQAAAAAAAAAAAAiwEAAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T10:10:34.841Z",
               "IsPinned": true,
@@ -73,27 +69,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "CGestionale.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CGestionale.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAASwGYAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAmwKIAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T14:13:20.447Z",
               "IsPinned": true,
               "EditorCaption": ""
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "CFigura.cs",
               "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
               "RelativeDocumentMoniker": "EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
               "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsReGuardiePedoniBertoldoMatteo\\EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
               "RelativeToolTip": "EsReGuardiePedoniBertoldoMatteo\\CFigura.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBEAAABOAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBEAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T08:16:42.346Z",
               "EditorCaption": ""

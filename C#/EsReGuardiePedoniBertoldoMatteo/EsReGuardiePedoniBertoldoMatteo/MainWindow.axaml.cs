@@ -1,4 +1,5 @@
 ﻿using Avalonia.Controls;
+using Avalonia.Interactivity;
 using Avalonia.LogicalTree;
 using Avalonia.Media;
 using System;
@@ -62,7 +63,6 @@ public partial class MainWindow : Window
                 Content = p.Nome + "\n♟️",
                 Tag = p
             };
-
             b.Click += (sender, e) => g.EventoCattura(p, "Cattura "+ p.Nome);
 
             Pedoni.Children.Add(b);
@@ -76,7 +76,7 @@ public partial class MainWindow : Window
         {
             Button b = new Button
             {
-                Content = gua.Nome + "\n♟️",
+                Content = gua.Nome + "\n♖",
                 Tag = gua
             };
             b.Click += (sender, e) => g.EventoCattura(gua, "Cattura "+ gua.Nome);
