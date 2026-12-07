@@ -9,14 +9,12 @@ namespace EsOcaBertoldoMatteo
     public class CCasella
     {
         public int Numero { get; set; }
-        private static int num = 0;
         public EventHandler Evento;
         public ETipoCasella? Tipo { get; set; }
 
-        public CCasella()
+        public CCasella(int numero) //il numero arriva dal tabellone: prima c'era un contatore static condiviso
         {
-            Numero = num;
-            num++;
+            Numero = numero;
         }
 
         public void Turno()

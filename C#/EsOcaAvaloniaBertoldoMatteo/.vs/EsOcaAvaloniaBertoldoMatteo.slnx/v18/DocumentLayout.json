@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esocaavaloniabertoldomatteo\\esocaavaloniabertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|solutionrelative:esocaavaloniabertoldomatteo\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esocaavaloniabertoldomatteo\\esocaavaloniabertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|solutionrelative:esocaavaloniabertoldomatteo\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esocaavaloniabertoldomatteo\\esocaavaloniabertoldomatteo\\etipocasella.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|solutionrelative:esocaavaloniabertoldomatteo\\etipocasella.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esocaavaloniabertoldomatteo\\esocaavaloniabertoldomatteo\\cgiocatore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|solutionrelative:esocaavaloniabertoldomatteo\\cgiocatore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esocaavaloniabertoldomatteo\\esocaavaloniabertoldomatteo\\ccasella.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|solutionrelative:esocaavaloniabertoldomatteo\\ccasella.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|c:\\users\\asus\\desktop\\itisrossi\\4rossi\\informatica\\c#\\esocaavaloniabertoldomatteo\\esocaavaloniabertoldomatteo\\ctabellone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B27F9169-2F14-4561-E8D4-BC6AB0116014}|EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo.csproj|solutionrelative:esocaavaloniabertoldomatteo\\ctabellone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CTabellone.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\CTabellone.cs",
+              "RelativeDocumentMoniker": "EsOcaAvaloniaBertoldoMatteo\\CTabellone.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\CTabellone.cs",
+              "RelativeToolTip": "EsOcaAvaloniaBertoldoMatteo\\CTabellone.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAgwMMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T16:03:44.411Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CCasella.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\CCasella.cs",
+              "RelativeDocumentMoniker": "EsOcaAvaloniaBertoldoMatteo\\CCasella.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\CCasella.cs",
+              "RelativeToolTip": "EsOcaAvaloniaBertoldoMatteo\\CCasella.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T21:35:12.388Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CGiocatore.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\CGiocatore.cs",
+              "RelativeDocumentMoniker": "EsOcaAvaloniaBertoldoMatteo\\CGiocatore.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\CGiocatore.cs",
+              "RelativeToolTip": "EsOcaAvaloniaBertoldoMatteo\\CGiocatore.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T21:35:30.289Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ETipoCasella.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\ETipoCasella.cs",
+              "RelativeDocumentMoniker": "EsOcaAvaloniaBertoldoMatteo\\ETipoCasella.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\ETipoCasella.cs",
+              "RelativeToolTip": "EsOcaAvaloniaBertoldoMatteo\\ETipoCasella.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T21:36:34.001Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml",
+              "RelativeToolTip": "EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T21:34:30.673Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\ITISROSSI\\4Rossi\\INFORMATICA\\C#\\EsOcaAvaloniaBertoldoMatteo\\EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml.cs",
+              "RelativeToolTip": "EsOcaAvaloniaBertoldoMatteo\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T21:34:28.489Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

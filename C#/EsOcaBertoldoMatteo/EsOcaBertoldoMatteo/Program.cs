@@ -1,8 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Net.Configuration;
-using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -15,7 +13,14 @@ namespace EsOcaBertoldoMatteo
         public static void Main(string[] args)
         {
             Program p = new Program();
-            p.Tabellone = new CTabellone();
+            int n = 0;
+            //scelta del numero di giocatori: 2, 3 o più
+            while (n < 2 || n > 6)
+            {
+                Console.Write("Numero di giocatori (2-6): ");
+                int.TryParse(Console.ReadLine(), out n);
+            }
+            p.Tabellone = new CTabellone(n);
             p.IniziaGioco();
         }
 
@@ -44,14 +49,18 @@ namespace EsOcaBertoldoMatteo
                     Console.WriteLine("Inserisci nome: ");
                     Tabellone.Giocatori[i].Nome = Console.ReadLine();
                 } while (Tabellone.Giocatori[i].Nome == "");
-                Tabellone.Giocatori[i].Fine += OnFine; //CORREGGI
+                Tabellone.Giocatori[i].Fine += OnFine;
             }
         }
 
         public void OnFine(object sender, EventArgs e)
         {
             if(sender is CGiocatore gio)
-            Console.WriteLine(gio.Nome + " Ha vinto in "+ gio.Turni+ " turni");
+            {
+                //numero del giocatore nell'array degli iscritti, +1 perché si conta da 1
+                int n = Array.IndexOf(Tabellone.Giocatori, gio) + 1;
+                Console.WriteLine("HA VINTO IL GIOCATORE n° " + n + " (" + gio.Nome + ") in " + gio.Turni + " turni");
+            }
             Fine = true;
         }
     }

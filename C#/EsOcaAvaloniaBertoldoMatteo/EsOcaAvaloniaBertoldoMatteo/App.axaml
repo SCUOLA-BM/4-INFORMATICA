@@ -1,0 +1,14 @@
+﻿<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="EsOcaAvaloniaBertoldoMatteo.App"
+             RequestedThemeVariant="Light">
+             <!-- CORREZIONE: forzato "Light". Prima con "Default" l'app seguiva il tema di Windows:
+                  in dark mode il TextBox del nome diventava nero quando ci si cliccava dentro e
+                  il testo nero non si leggeva più. Tutti i colori del gioco sono chiari, quindi
+                  il tema chiaro è l'unico coerente. -->
+
+    <Application.Styles>
+        <FluentTheme />
+        <StyleInclude Source="avares://Avalonia.Controls.ColorPicker/Themes/Fluent/Fluent.xaml" />
+    </Application.Styles>
+</Application>

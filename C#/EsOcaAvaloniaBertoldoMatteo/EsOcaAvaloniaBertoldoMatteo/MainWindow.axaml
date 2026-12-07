@@ -1,0 +1,82 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="EsOcaAvaloniaBertoldoMatteo.MainWindow"
+        Title="EsOcaAvaloniaBertoldoMatteo"
+        Background="Beige">
+<StackPanel Margin="15">
+        <Border Background="Ivory" BorderBrush="SaddleBrown" BorderThickness="2" CornerRadius="10" Padding="15">
+            <StackPanel x:Name="Setting" Spacing="12">
+        
+                <TextBlock Text="⚙️ IMPOSTAZIONI PARTITA" FontSize="16" FontWeight="Bold" Foreground="DarkGreen" HorizontalAlignment="Center"/>
+
+                <StackPanel Spacing="4">
+                    <TextBlock Text="Nome giocatore:" FontWeight="SemiBold" Foreground="SaddleBrown"/>
+                    <TextBox Name="TxtNomeGio" Background="OldLace" Foreground="Black" BorderBrush="Tan" CornerRadius="6"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                    <TextBlock Text="Colore pedina:" FontWeight="SemiBold" Foreground="SaddleBrown" VerticalAlignment="Center"/>
+                    <ColorPicker Name="PickerColor" Color="Red"/>
+                </StackPanel>
+
+                <Grid ColumnDefinitions="*,10,*">
+                    <Button Grid.Column="0"  Click="Button_Click" Content="➕ AGGIUNGI" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="SaddleBrown" 
+                            Foreground="Ivory" FontWeight="Bold" Padding="8" CornerRadius="8"/>
+
+                    <Button Grid.Column="2" Click="Button_Click_1" Content="▶️ START" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="ForestGreen" Foreground="Ivory" FontWeight="Bold" Padding="8" CornerRadius="8"/>
+                </Grid>
+
+                <TextBlock Name="Output" Foreground="DarkGreen" FontWeight="SemiBold" TextWrapping="Wrap" HorizontalAlignment="Center"/>
+                   
+            </StackPanel>
+        </Border>
+        <DockPanel Margin="15" Name="Play" IsVisible="false">
+            <Border DockPanel.Dock="Top" Background="ForestGreen" CornerRadius="8" Padding="10" Margin="0,0,0,15">
+                <TextBlock Text="GIOCO DELL'OCA 🪿" Foreground="Ivory" FontSize="24" FontWeight="Bold" TextAlignment="Center"/>
+            </Border>
+
+            <StackPanel DockPanel.Dock="Left" VerticalAlignment="Top">
+                <Border Background="Wheat" BorderBrush="SaddleBrown" BorderThickness="4" CornerRadius="10" Padding="8">
+                    <Grid x:Name="GridTabellone" ColumnDefinitions="60,60,60,60,60,60,60,60,60" RowDefinitions="60,60,60,60,60,60,60"/>
+                </Border>
+            </StackPanel>
+
+            <Border Margin="15,0,0,0" Background="Ivory" BorderBrush="SaddleBrown" BorderThickness="2" CornerRadius="10" Padding="15">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Top" HorizontalAlignment="Center" Spacing="8" Margin="0,0,0,15">
+                        <TextBlock x:Name="TxtTurno" Text="Turno:" FontSize="16" FontWeight="Bold" Foreground="DarkGreen" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Lancia il dado" FontWeight="SemiBold" Foreground="SaddleBrown" HorizontalAlignment="Center"/>
+                    
+                        <Button Name="BtnDado" Width="80" Height="80" Background="White" BorderBrush="DimGray" Click="BtnDado_Click"
+                                BorderThickness="3" CornerRadius="14" HorizontalContentAlignment="Center" VerticalContentAlignment="Center">
+                            <TextBlock x:Name="TxtValoreDado" Text="1️⃣" FontSize="36" Foreground="Black"/>
+                        </Button>
+                    </StackPanel>
+
+                    <TextBlock DockPanel.Dock="Top" Text="Risultati dei tiri:" FontWeight="Bold" Foreground="DarkGreen" Margin="0,0,0,5"/>
+
+                    <!-- MaxHeight: la lista non allunga più la finestra oltre lo schermo -->
+                    <ListBox Name="ListRisultati" Background="OldLace" Foreground="Black" BorderBrush="Tan" BorderThickness="1" CornerRadius="6"
+                             MaxHeight="320" ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+                </DockPanel>
+            </Border>
+        </DockPanel>
+        <Border Name="End" IsVisible="False" Background="Ivory" BorderBrush="Goldenrod" BorderThickness="3" CornerRadius="10" Padding="20">
+            <StackPanel Spacing="15" VerticalAlignment="Center" HorizontalAlignment="Center">
+        
+                <TextBlock Text="🏆 PARTITA TERMINATA! 🏆" FontSize="20" FontWeight="Bold" Foreground="DarkGreen" TextAlignment="Center"/>
+
+                <TextBlock Text="🪿" FontSize="48" HorizontalAlignment="Center"/>
+
+                <TextBlock Name="TxtVincitore" Text="Ha vinto il Giocatore!" FontSize="18" FontWeight="Bold" Foreground="SaddleBrown" TextWrapping="Wrap" TextAlignment="Center"/>
+
+                <Button Name="BtnRigioca" Click="BtnRigioca_Click" Content="🔄 NUOVA PARTITA" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Background="ForestGreen" 
+                        Foreground="Ivory" FontWeight="Bold" Padding="10" CornerRadius="8"/>
+
+            </StackPanel>
+        </Border>
+    </StackPanel>
+</Window>

@@ -1,7 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Net.Configuration;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -12,18 +11,18 @@ namespace EsOcaBertoldoMatteo
         public CCasella[] Caselle;
         public CGiocatore[] Giocatori;
         public int Turno;
-        public string msg;
+        public string msg { get; set; }
         CGiocatore g;
-        public const int NumGiocatori = 2; //SELEZIONA NUMERO GIOCATORI
+        public int NumGiocatori; //scelto dall'utente all'avvio (prima era una costante = 3)
 
-        public CTabellone()
+        public CTabellone(int numGiocatori)
         {
+            NumGiocatori = numGiocatori; //il valore arriva da Program.Main
             Turno = 0;
             Caselle = new CCasella[64];
             InizializzaCaselle();
             Giocatori = new CGiocatore[NumGiocatori];
             InizializzaGiocatori();
-            g = new CGiocatore("esempio");
             Tabellone();
             msg = "";
         }
@@ -40,7 +39,7 @@ namespace EsOcaBertoldoMatteo
         {
             for(int i = 0; i<64; i++)
             {
-                Caselle[i] = new CCasella();
+                Caselle[i] = new CCasella(i);
             }
         }
 
@@ -66,7 +65,7 @@ namespace EsOcaBertoldoMatteo
                 else if (c.Numero == 31)
                 {
                     c.Tipo = ETipoCasella.Prigione;
-                    c.Evento += OnPonte;
+                    c.Evento += OnPrigione;
                 }
                 else if (c.Numero == 42)
                 {
@@ -78,20 +77,40 @@ namespace EsOcaBertoldoMatteo
                     c.Tipo = ETipoCasella.Scheletro;
                     c.Evento += OnScheletro;
                 }
-                c.Tipo = null;
             }
         }
         public string Muovi()
         {
             g = Giocatori[Turno];
             Turno++;
-            if (Turno == NumGiocatori) Turno = 0;
+            Turno = Turno % NumGiocatori;
+
             if (g.Casa > 0)
             {
-                g.Tira(null);
-                return "\n"+g.Nome + "deve restare per ancora "+g.Casa+" turni in Casa";
+                //i turni di attesa si scalano qui e non in Tira, così il conteggio mostrato è giusto
+                string s = "\n" + g.Nome + " deve restare ancora " + g.Casa + " turni in Casa";
+                g.Casa--;
+                return s;
             }
+            if (g.Prigione)
+            {
+                //chi è in Prigione salta il turno: senza questo controllo si ritriggerava la casella 31 a ogni giro
+                return "\n" + g.Nome + " è in Prigione (31) e aspetta che un altro giocatore ci finisca";
+            }
+
             Caselle[g.Tira(null)].Turno();
+
+            //SE ARRIVA SULLA CASELLA DI UN ALTRO GIOCATORE, LO MANDA ALLA PARTENZA
+            //controllo fatto dopo gli effetti della casella, così vale anche per la posizione finale dopo Oca/Ponte/Labirinto/Scheletro
+            foreach (CGiocatore altro in Giocatori)
+            {
+                if (altro != g && altro.Posizione == g.Posizione && g.Posizione > 0)
+                {
+                    altro.Posizione = 0;
+                    msg += "\n" + altro.Nome + " era sulla casella " + g.Posizione + " e torna alla partenza";
+                }
+            }
+
             return "\n" + g.Nome + " spostato in casella (" + g.Posizione + ") con lancio di "+ g.Dadi;
         }
 
@@ -109,54 +128,40 @@ namespace EsOcaBertoldoMatteo
 
         public void OnPonte(object sender, EventArgs e)
         {
-            if (sender is CCasella c)
-            {
-                g.Posizione = 12;
-                Caselle[g.Posizione].Turno();
-            }
-            msg += "\n" + g.Nome + " è finito nella casella Ponte (6) ed è saltato alla casella " + g.Posizione;
+            //"si ripete il movimento": si riusa lo stesso tiro di dadi (prima si saltava sempre alla casella 12)
+            msg += "\n" + g.Nome + " è finito nella casella Ponte (6) e ripete il movimento";
+            Caselle[g.Tira(g.Dadi)].Turno();
+            msg += " fino alla casella " + g.Posizione;
         }
 
         public void OnCasa(object sender, EventArgs e)
         {
-            if (sender is CCasella c)
-            {
-                g.Casa = 3;
-            }
+            g.Casa = 3;
             msg += "\n" + g.Nome + " è finito nella casella Casa (19) e ci rimarrà per 3 turni";
         }
 
         public void OnPrigione(object sender, EventArgs e)
         {
-            if (sender is CCasella c)
+            foreach(CGiocatore gio in Giocatori)
             {
-                foreach(CGiocatore gio in Giocatori)
-                {
-                    gio.Prigione = false;
-                }
-                g.Prigione = true;
-                msg += "\n" + g.Nome + " è finito nella casella Prigione (31) e ci rimarrà fino a quando un altro giocatore non ci finisce";
+                gio.Prigione = false;
             }
+            g.Prigione = true;
+            msg += "\n" + g.Nome + " è finito nella casella Prigione (31) e ci rimarrà fino a quando un altro giocatore non ci finisce";
         }
 
         public void OnLabirinto(object sender, EventArgs e)
         {
-            if (sender is CCasella c)
-            {
-                g.Posizione = 39;
-                Caselle[g.Posizione].Turno();
-                msg += "\n" + g.Nome + " è finito nella casella Labirinto (42) ed è tornato alla casella " + g.Posizione;
-            }
+            g.Posizione = 39;
+            msg += "\n" + g.Nome + " è finito nella casella Labirinto (42) ed è tornato alla casella " + g.Posizione;
+            Caselle[g.Posizione].Turno();
         }
 
         public void OnScheletro(object sender, EventArgs e)
         {
-            if (sender is CCasella c)
-            {
-                g.Posizione = 1;
-                Caselle[g.Posizione].Turno();
-                msg += "\n" + g.Nome + " è finito nella casella Scheletro (58) ed è tornato alla casella " + g.Posizione;
-            }
+            g.Posizione = 1;
+            msg += "\n" + g.Nome + " è finito nella casella Scheletro (58) ed è tornato alla casella " + g.Posizione;
+            Caselle[g.Posizione].Turno();
         }
 
     }
